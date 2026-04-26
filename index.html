@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>API weather</title>
+  </head>
+  <body>
+    <div class="weather-card">
+      <h2>Погода в городе</h2>
+      <div class="search-box">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Введите город, например Moscow"
+        />
+        <button id="searchBtn">Узнать погоду</button>
+      </div>
+      <div class="weather-info" id="weatherInfo">
+        <!-- Данные появятся здесь -->
+        <p>Нажмите кнопку, чтобы увидеть погоду</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
